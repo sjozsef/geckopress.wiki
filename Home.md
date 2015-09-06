@@ -32,3 +32,23 @@ Spyc: <https://github.com/mustangostang/spyc>
 GeckoPress uses BootStrap as CSS framework. It's the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web. 
 
 More about Bootstrap: <http://getbootstrap.com/>
+
+## Supported plugins
+
+GeckoPress supports a lot of commonly used plugins. 
+
+### PolyLang
+
+PolyLang is a MultiLanguage plugin like WPML. GeckoPress can add a language switcher to the navigation if PolyLang is installed and configured.
+
+### MetaSlider and RevSlider
+
+GeckoPress uses these two optionally plugin for displaying sliders. 
+
+### Page Builder by SiteOrigin, SiteOrigin Widgets Bundle & Ultimate Add-ons for SiteOrigin
+
+GeckoPress has some default formatting for SiteOrigin Page Builder widgets. 
+
+### Contact Form 7
+
+GeckoPress has a SiteOrigin Page Builder widget for Contact Form 7 to easily add your contact forms.  
