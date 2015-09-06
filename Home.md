@@ -10,6 +10,20 @@ You can use the framework as a boilerplate of your project. You can edit GeckoPr
 
 YAML is a human friendly data serialization standard for all programming languages. GeckoPress uses the Spyc library to load YAML files as associative arrays. 
 
+A YAML file looks like this:
+
+    blog-thumbnail:
+        width: 625
+        height: 351
+        crop: true
+
+This YAML file processed with Spyc gives an array:
+
+    $data = ['blog-thumbnail' => 
+        ['width' => 625, 'height' => 351, crop => true]]; 
+
+And using these data, GeckoPress will automatically adds an image size named 'blog-thumbnail' with size 625x351, cropped. 
+
 More about YAML: <http://yaml.org/>
 Spyc: <https://github.com/mustangostang/spyc>
 
