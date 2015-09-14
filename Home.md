@@ -51,4 +51,9 @@ GeckoPress has some default formatting for SiteOrigin Page Builder widgets.
 
 ### Contact Form 7
 
-GeckoPress has a SiteOrigin Page Builder widget for Contact Form 7 to easily add your contact forms.  
+GeckoPress has a SiteOrigin Page Builder widget for Contact Form 7 to easily add your contact forms.
+
+## Coding Standards
+
+See WordPress Codex: https://codex.wordpress.org/WordPress_Coding_Standards
+We using WPCF for validating PHP code: https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards
